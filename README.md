@@ -103,6 +103,11 @@ I’m a Full Stack Laravel Developer focused on building secure, scalable, and h
 <h2>🎓 Education</h2>
 
 <p>
+<strong>Master in Information Technology (MIT)</strong><br/>
+Amrit Campus
+</p>
+
+<p>
 <strong>Bachelor in Computer Application (BCA)</strong><br/>
 Completed
 </p>
